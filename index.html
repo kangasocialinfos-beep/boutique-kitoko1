@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boutique Kitoko</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">Boutique Kitoko</div>
+
+    <nav class="nav">
+      <a href="#">Accueil</a>
+      <a href="#products">Produits</a>
+      <a href="#">Promo</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <div class="banner-content">
+      <h1>Bienvenue dans notre boutique</h1>
+      <p>Chaussures, casquettes, vêtements et accessoires à bon prix.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="products" class="products-grid"></section>
+  </main>
+
+  <button class="floating-cart-btn" aria-label="Panier">
+    <span class="cart-icon">🛒</span>
+    <span class="cart-count">0</span>
+  </button>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
